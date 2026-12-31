@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/RPostgreSQL_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/RPostgreSQL/RPostgreSQL_{{ version }}.tar.gz
-  sha256: f0593aa325cbabe7d7f984869e87cd86d350aeb9b9bf589191c9ebbb986c7d1c
+  sha256: f215ab6ffe2533e56018f07cbb42014e1430b84bf56e9bd2cc8fd066e8f0963c
 
 build:
   number: 4
